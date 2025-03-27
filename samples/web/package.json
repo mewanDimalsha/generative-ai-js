@@ -1,7 +1,7 @@
 {
   "type": "module",
   "scripts": {
-    "start": "node http-server.js",
+    "start": "node init && node http-server.js",
     "http-server": "node http-server.js"
   },
   "dependencies": {
